@@ -11,7 +11,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 <p><kbd>&nbsp;1&nbsp;·&nbsp;Build on your PC&nbsp;</kbd> → <kbd>&nbsp;2&nbsp;·&nbsp;Launch a finished SaaS&nbsp;</kbd> → <kbd>&nbsp;3&nbsp;·&nbsp;Own the server it runs on&nbsp;</kbd></p>
 
-<p><a href="https://zaimzamzuri.github.io"><b>zaimzamzuri.github.io</b></a> · every project in one place</p>
+<p><a href="https://zaimzamzuri.my"><b>zaimzamzuri.my</b></a> · every project in one place</p>
 
 </div>
 
@@ -23,11 +23,11 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/own-devkit/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://zaimzamzuri.github.io/own-devkit/img/app-projects-dark.webp"><img src="https://zaimzamzuri.github.io/own-devkit/img/app-projects-light.webp" width="100%" alt="The OWN DevKit window, Projects: four projects running on one PC, each at its .localhost address."></picture></a><br>
+<a href="https://zaimzamzuri.my/own-devkit/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://zaimzamzuri.my/own-devkit/img/app-projects-dark.webp"><img src="https://zaimzamzuri.my/own-devkit/img/app-projects-light.webp" width="100%" alt="The OWN DevKit window, Projects: four projects running on one PC, each at its .localhost address."></picture></a><br>
 <sub><b>PLATE I.</b> Four projects, one PC.</sub>
 
 <sub><b>STEP 1 · BUILD</b></sub><br>
-<a href="https://zaimzamzuri.github.io/own-devkit/"><img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/own-devkit/">OWN DevKit</a></b>
+<a href="https://zaimzamzuri.my/own-devkit/"><img src="https://zaimzamzuri.my/own-devkit/devkit-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/own-devkit/">OWN DevKit</a></b>
 
 **Your whole dev kit on any Windows PC.**
 
@@ -38,16 +38,16 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/own-devkit?label=latest&color=b8391f)](https://github.com/zaimzamzuri/own-devkit/releases/latest)
 
-[Website](https://zaimzamzuri.github.io/own-devkit/) · [Download](https://github.com/zaimzamzuri/own-devkit/releases/latest) · [Code](https://github.com/zaimzamzuri/own-devkit)
+[Website](https://zaimzamzuri.my/own-devkit/) · [Download](https://github.com/zaimzamzuri/own-devkit/releases/latest) · [Code](https://github.com/zaimzamzuri/own-devkit)
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/launch-x/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-launchx-dark.webp"><img src=".github/readme/plate-launchx-light.webp" width="100%" alt="The LaunchX admin statistics page: sign-ins, paying users, revenue, new users and a revenue-by-month chart."></picture></a><br>
+<a href="https://zaimzamzuri.my/launch-x/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-launchx-dark.webp"><img src=".github/readme/plate-launchx-light.webp" width="100%" alt="The LaunchX admin statistics page: sign-ins, paying users, revenue, new users and a revenue-by-month chart."></picture></a><br>
 <sub><b>PLATE II.</b> Who signs in, who pays.</sub>
 
 <sub><b>STEP 2 · LAUNCH</b></sub><br>
-<a href="https://zaimzamzuri.github.io/launch-x/"><img src="https://zaimzamzuri.github.io/launch-x/img/logo.png" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/launch-x/">LaunchX</a></b>
+<a href="https://zaimzamzuri.my/launch-x/"><img src="https://zaimzamzuri.my/launch-x/img/logo.png" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/launch-x/">LaunchX</a></b>
 
 **A finished SaaS, so your time goes into your product.**
 
@@ -58,16 +58,16 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/launch-x?label=latest&color=c2410c)](https://github.com/zaimzamzuri/launch-x/releases/latest)
 
-[Website](https://zaimzamzuri.github.io/launch-x/) · [Quick start](https://github.com/zaimzamzuri/launch-x#quick-start) · [Code](https://github.com/zaimzamzuri/launch-x)
+[Website](https://zaimzamzuri.my/launch-x/) · [Quick start](https://github.com/zaimzamzuri/launch-x#quick-start) · [Code](https://github.com/zaimzamzuri/launch-x)
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/project-own/"><picture><img src="https://zaimzamzuri.github.io/project-own/img/apps.webp" width="100%" alt="The Apps page of Project OWN (Open Web Node): Uptime Kuma, Vaultwarden, Forgejo and Roundcube webmail running, each at its own address."></picture></a><br>
+<a href="https://zaimzamzuri.my/project-own/"><picture><img src="https://zaimzamzuri.my/project-own/img/apps.webp" width="100%" alt="The Apps page of Project OWN (Open Web Node): Uptime Kuma, Vaultwarden, Forgejo and Roundcube webmail running, each at its own address."></picture></a><br>
 <sub><b>PLATE III.</b> Apps on a server you own.</sub>
 
 <sub><b>STEP 3 · OWN</b></sub><br>
-<a href="https://zaimzamzuri.github.io/project-own/"><img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/project-own/">Project OWN</a></b> (Open Web Node)
+<a href="https://zaimzamzuri.my/project-own/"><img src="https://zaimzamzuri.my/project-own/own-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/project-own/">Project OWN</a></b> (Open Web Node)
 
 **Your own server, set up in one line.**
 
@@ -78,7 +78,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/project-own?label=latest&color=b8391f)](https://github.com/zaimzamzuri/project-own/releases/latest)
 
-[Website](https://zaimzamzuri.github.io/project-own/) · [Install](https://github.com/zaimzamzuri/project-own#install) · [Code](https://github.com/zaimzamzuri/project-own)
+[Website](https://zaimzamzuri.my/project-own/) · [Install](https://github.com/zaimzamzuri/project-own#install) · [Code](https://github.com/zaimzamzuri/project-own)
 
 </td>
 </tr>
@@ -114,44 +114,44 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
+<a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
 <sub><b>PLATE IV.</b> Skip the scenic route.</sub>
 
-<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/riftline/">Riftline</a></b>
+<a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/riftline/">Riftline</a></b>
 
 **Lower your ping. Free.** Finds a faster route to your game's server and puts only your game on it, through a relay you run. The relay is one line on Linux, or one click on Project OWN.
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/riftline?label=latest&color=0e7490)](https://github.com/zaimzamzuri/riftline/releases/latest)
 
-[Download](https://github.com/zaimzamzuri/riftline/releases/latest/download/Riftline.exe) · [Website](https://zaimzamzuri.github.io/riftline/) · [Code](https://github.com/zaimzamzuri/riftline)
+[Download](https://github.com/zaimzamzuri/riftline/releases/latest/download/Riftline.exe) · [Website](https://zaimzamzuri.my/riftline/) · [Code](https://github.com/zaimzamzuri/riftline)
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
+<a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
 <sub><b>PLATE V.</b> Only the OLED goes dark.</sub>
 
-<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
+<a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/oled-saver/">OLED Saver</a></b>
 
 **Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/oled-saver?label=latest&color=0969da)](https://github.com/zaimzamzuri/oled-saver/releases/latest)
 
-[Download](https://github.com/zaimzamzuri/oled-saver/releases/latest/download/OledSaver.exe) · [Website](https://zaimzamzuri.github.io/oled-saver/) · [Code](https://github.com/zaimzamzuri/oled-saver)
+[Download](https://github.com/zaimzamzuri/oled-saver/releases/latest/download/OledSaver.exe) · [Website](https://zaimzamzuri.my/oled-saver/) · [Code](https://github.com/zaimzamzuri/oled-saver)
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
+<a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
 <sub><b>PLATE VI.</b> Measured on your own PC.</sub>
 
-<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
+<a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/dns-picker/">DNS Picker</a></b>
 
 **The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 100 KB.
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/dns-picker?label=latest&color=1658d2)](https://github.com/zaimzamzuri/dns-picker/releases/latest)
 
-[Download](https://github.com/zaimzamzuri/dns-picker/releases/latest/download/DnsPicker.exe) · [Website](https://zaimzamzuri.github.io/dns-picker/) · [Code](https://github.com/zaimzamzuri/dns-picker)
+[Download](https://github.com/zaimzamzuri/dns-picker/releases/latest/download/DnsPicker.exe) · [Website](https://zaimzamzuri.my/dns-picker/) · [Code](https://github.com/zaimzamzuri/dns-picker)
 
 </td>
 </tr>
@@ -166,17 +166,17 @@ On your Windows PC:
 irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.ps1 | iex
 
 # Riftline
-irm https://zaimzamzuri.github.io/riftline/win | iex
+irm https://zaimzamzuri.my/riftline/win | iex
 ```
 
 On a fresh Debian or Ubuntu server:
 
 ```sh
 # Project OWN (Open Web Node): then finish in the browser, step by step
-curl -fsSL https://zaimzamzuri.github.io/project-own/install | sudo bash
+curl -fsSL https://zaimzamzuri.my/project-own/install | sudo bash
 
 # Or only a Riftline relay
-curl -fsSL https://zaimzamzuri.github.io/riftline/relay | sudo bash
+curl -fsSL https://zaimzamzuri.my/riftline/relay | sudo bash
 ```
 
 ## What every project promises
@@ -195,7 +195,7 @@ curl -fsSL https://zaimzamzuri.github.io/riftline/relay | sudo bash
 
 <br>
 
-**[zaimzamzuri.github.io](https://zaimzamzuri.github.io)**<br>
+**[zaimzamzuri.my](https://zaimzamzuri.my)**<br>
 <sub>Found a bug or have an idea? Open an issue on that project's repo.</sub>
 
 </div>
