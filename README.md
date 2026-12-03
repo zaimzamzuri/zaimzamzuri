@@ -82,13 +82,13 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 ```mermaid
 flowchart LR
-    lx["LaunchX<br/>plain PHP, MIT"]
     dev["OWN DevKit<br/>on your PC"]
+    lx["LaunchX<br/>plain PHP, MIT"]
     app["Your SaaS"]
     own["Project OWN<br/>(Open Web Node)<br/>on your server"]
     site["Your live site"]
-    lx -->|"start from it"| app
     dev -->|"runs it"| app
+    lx -->|"start from it"| app
     app -->|"publish in one click"| own
     own -->|"hosts it, with HTTPS"| site
     own -.->|"backups come home"| dev
