@@ -85,12 +85,10 @@ flowchart LR
     dev["OWN DevKit<br/>on your PC"]
     lx["LaunchX<br/>plain PHP, MIT"]
     app["Your SaaS"]
-    own["Project OWN<br/>(Open Web Node)<br/>on your server"]
-    site["Your live site"]
+    own["Project OWN (Open Web Node)<br/>hosts it on your server,<br/>with HTTPS and backups"]
     dev -->|"runs it"| app
     lx -->|"start from it"| app
     app -->|"publish in one click"| own
-    own -->|"hosts it, with HTTPS"| site
     dev -.->|"fetches its backups, encrypted"| own
     classDef ownk stroke:#e4572e,stroke-width:2px
     classDef lxk stroke:#f97316,stroke-width:2px
