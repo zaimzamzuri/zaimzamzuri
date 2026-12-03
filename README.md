@@ -1,6 +1,9 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/masthead-dark.svg">
+  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP. No accounts, no ads, no tracking. Six tools, every feature free. Build it. Launch it. Own it.">
+</picture>
 
-<h1>Build it. Launch it. Own it.</h1>
+<div align="center">
 
 <p><b>Free, open-source software that takes your idea from your PC to your own server,</b><br>
 plus small Windows tools that each fix one thing well.<br>
@@ -20,10 +23,11 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/own-devkit/"><img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="52" height="52" alt="OWN DevKit"></a>
+<a href="https://zaimzamzuri.github.io/own-devkit/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://zaimzamzuri.github.io/own-devkit/img/app-projects-dark.webp"><img src="https://zaimzamzuri.github.io/own-devkit/img/app-projects-light.webp" width="100%" alt="The OWN DevKit window, Projects: four projects running on one PC, each at its .localhost address."></picture></a><br>
+<sub><b>PLATE I.</b> Four projects, one PC.</sub>
 
 <sub><b>STEP 1 · BUILD</b></sub><br>
-<b><a href="https://zaimzamzuri.github.io/own-devkit/">OWN DevKit</a></b>
+<a href="https://zaimzamzuri.github.io/own-devkit/"><img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/own-devkit/">OWN DevKit</a></b>
 
 **Your whole dev kit on any Windows PC.**
 
@@ -39,10 +43,11 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/launch-x/"><img src="https://zaimzamzuri.github.io/launch-x/img/logo.png" width="52" height="52" alt="LaunchX"></a>
+<a href="https://zaimzamzuri.github.io/launch-x/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-launchx-dark.webp"><img src=".github/readme/plate-launchx-light.webp" width="100%" alt="The LaunchX admin statistics page: sign-ins, paying users, revenue, new users and a revenue-by-month chart."></picture></a><br>
+<sub><b>PLATE II.</b> Who signs in, who pays.</sub>
 
 <sub><b>STEP 2 · LAUNCH</b></sub><br>
-<b><a href="https://zaimzamzuri.github.io/launch-x/">LaunchX</a></b>
+<a href="https://zaimzamzuri.github.io/launch-x/"><img src="https://zaimzamzuri.github.io/launch-x/img/logo.png" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/launch-x/">LaunchX</a></b>
 
 **A finished SaaS, so your time goes into your product.**
 
@@ -58,10 +63,11 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/project-own/"><img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="52" height="52" alt="Project OWN (Open Web Node)"></a>
+<a href="https://zaimzamzuri.github.io/project-own/"><picture><img src="https://zaimzamzuri.github.io/project-own/img/apps.webp" width="100%" alt="The Apps page of Project OWN (Open Web Node): Uptime Kuma, Vaultwarden, Forgejo and Roundcube webmail running, each at its own address."></picture></a><br>
+<sub><b>PLATE III.</b> Apps on a server you own.</sub>
 
 <sub><b>STEP 3 · OWN</b></sub><br>
-<b><a href="https://zaimzamzuri.github.io/project-own/">Project OWN</a></b> (Open Web Node)
+<a href="https://zaimzamzuri.github.io/project-own/"><img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/project-own/">Project OWN</a></b> (Open Web Node)
 
 **Your own server, set up in one line.**
 
@@ -108,9 +114,10 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/riftline.svg" width="44" height="44" alt="Riftline"></a>
+<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
+<sub><b>PLATE IV.</b> Skip the scenic route.</sub>
 
-<b><a href="https://zaimzamzuri.github.io/riftline/">Riftline</a></b>
+<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/riftline/">Riftline</a></b>
 
 **Lower your ping. Free.** Finds a faster route to your game's server and puts only your game on it, through a relay you run. The relay is one line on Linux, or one click on Project OWN.
 
@@ -121,9 +128,10 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/mark.svg" width="44" height="44" alt="OLED Saver"></a>
+<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
+<sub><b>PLATE V.</b> Only the OLED goes dark.</sub>
 
-<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
+<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
 
 **Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
 
@@ -134,9 +142,10 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 </td>
 <td width="33%" valign="top">
 
-<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/mark.svg" width="44" height="44" alt="DNS Picker"></a>
+<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
+<sub><b>PLATE VI.</b> Measured on your own PC.</sub>
 
-<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
+<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
 
 **The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 100 KB.
 
