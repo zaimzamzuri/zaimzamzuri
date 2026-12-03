@@ -85,15 +85,19 @@ flowchart LR
     dev["OWN DevKit<br/>on your PC"]
     lx["LaunchX<br/>plain PHP, MIT"]
     app["Your SaaS"]
-    own["Project OWN (Open Web Node)<br/>hosts it on your server,<br/>with HTTPS and backups"]
+    own["Project OWN<br/>(Open Web Node)<br/>hosts it on your server"]
+    pad["#160;#160;#160;#160;#160;#160;"]
     dev -->|"runs it"| app
     lx -->|"start from it"| app
     app -->|"publish in one click"| own
     dev -.->|"fetches its backups, encrypted"| own
+    own ~~~ pad
     classDef ownk stroke:#e4572e,stroke-width:2px
     classDef lxk stroke:#f97316,stroke-width:2px
     class dev,own ownk
     class lx lxk
+    classDef ghost fill:transparent,stroke:transparent,color:transparent
+    class pad ghost
 ```
 
 Each piece works on its own, and each is better with the others: OWN DevKit gives a LaunchX app the PHP and database it needs on your PC, publishes it to your Project OWN server, and keeps an encrypted copy of that server's backups at home.
