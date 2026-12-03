@@ -1,11 +1,194 @@
-### Free, open-source tools that do their one job well
+<div align="center">
+
+<h1>Build it. Launch it. Own it.</h1>
+
+<p><b>Free, open-source software that takes your idea from your PC to your own server,</b><br>
+plus small Windows tools that each fix one thing well.<br>
+No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
+
+<p><kbd>&nbsp;① Build on your PC&nbsp;</kbd> → <kbd>&nbsp;② Launch a finished SaaS&nbsp;</kbd> → <kbd>&nbsp;③ Own the server it runs on&nbsp;</kbd></p>
+
+<p><a href="https://zaimzamzuri.github.io"><b>zaimzamzuri.github.io</b></a> · every project in one place</p>
+
+</div>
+
+<br>
+
+## From idea to your own server
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/own-devkit/"><img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="52" height="52" alt="OWN DevKit"></a>
+
+<sub><b>① BUILD</b></sub><br>
+<b><a href="https://zaimzamzuri.github.io/own-devkit/">OWN DevKit</a></b>
+
+**Your whole dev kit on any Windows PC.**
+
+- PHP, Node.js, Python, Go and databases, side by side, from their makers' official builds
+- Drop a project in and it runs at `NAME.localhost`
+- Portable on a USB stick, editor included. No admin rights
+- Backups on your schedule, and one click to publish to your server
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/own-devkit?label=latest&color=e4572e)](https://github.com/zaimzamzuri/own-devkit/releases/latest)
+
+[Website](https://zaimzamzuri.github.io/own-devkit/) · [Download](https://github.com/zaimzamzuri/own-devkit/releases/latest) · [Code](https://github.com/zaimzamzuri/own-devkit)
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/launch-x/"><img src="https://zaimzamzuri.github.io/launch-x/img/logo.png" width="52" height="52" alt="LaunchX"></a>
+
+<sub><b>② LAUNCH</b></sub><br>
+<b><a href="https://zaimzamzuri.github.io/launch-x/">LaunchX</a></b>
+
+**A finished SaaS, so your time goes into your product.**
+
+- Sign-in, SSO, plans, payments, invoices, a store, an admin panel and an API, already built
+- Plain PHP: no framework, zero dependencies, pages in under 10 ms
+- Tested end to end before every release
+- MIT licence: build on it, sell it, keep your code
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/launch-x?label=latest&color=f97316)](https://github.com/zaimzamzuri/launch-x/releases/latest)
+
+[Website](https://zaimzamzuri.github.io/launch-x/) · [Quick start](https://github.com/zaimzamzuri/launch-x#quick-start) · [Code](https://github.com/zaimzamzuri/launch-x)
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/project-own/"><img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="52" height="52" alt="Project OWN (Open Web Node)"></a>
+
+<sub><b>③ OWN</b></sub><br>
+<b><a href="https://zaimzamzuri.github.io/project-own/">Project OWN</a></b> (Open Web Node)
+
+**Your own server, set up in one line.**
+
+- Websites, apps, email, backups and game servers, on a cheap VPS or an old PC
+- A step-by-step panel in plain words, in about 37 MB of memory
+- Never phones home. Remove the panel and your sites keep running
+- Early beta: try it on a spare machine first
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/project-own?label=latest&color=e4572e)](https://github.com/zaimzamzuri/project-own/releases/latest)
+
+[Website](https://zaimzamzuri.github.io/project-own/) · [Install](https://github.com/zaimzamzuri/project-own#install) · [Code](https://github.com/zaimzamzuri/project-own)
+
+</td>
+</tr>
+</table>
+
+## How they fit together
+
+```mermaid
+flowchart LR
+    lx["LaunchX<br/>plain PHP, MIT"]
+    subgraph pc["Your PC"]
+        dev["OWN DevKit"]
+        app["Your SaaS"]
+    end
+    subgraph server["Your server: a VPS or an old PC"]
+        own["Project OWN<br/>(Open Web Node)"]
+        site["Your live site"]
+    end
+    lx -->|"start from it"| app
+    dev -->|"runs it at NAME.localhost"| app
+    app -->|"publish in one click"| own
+    own -->|"hosts it, with HTTPS"| site
+    own -.->|"backups come home, encrypted"| dev
+    classDef ownk stroke:#e4572e,stroke-width:2px
+    classDef lxk stroke:#f97316,stroke-width:2px
+    class dev,own ownk
+    class lx lxk
+```
+
+Each piece works on its own, and each is better with the others: OWN DevKit gives a LaunchX app the PHP and database it needs on your PC, publishes it to your Project OWN server, and keeps an encrypted copy of that server's backups at home.
+
+## Small tools for your Windows PC
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/riftline/"><img src="https://zaimzamzuri.github.io/riftline/img/riftline.svg" width="44" height="44" alt="Riftline"></a>
+
+<b><a href="https://zaimzamzuri.github.io/riftline/">Riftline</a></b>
+
+**Lower your ping. Free.** Finds a faster route to your game's server and puts only your game on it, through a relay you run. The relay is one line on Linux, or one click on Project OWN.
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/riftline?label=latest&color=2fd8ea)](https://github.com/zaimzamzuri/riftline/releases/latest)
+
+[Download](https://github.com/zaimzamzuri/riftline/releases/latest/download/Riftline.exe) · [Website](https://zaimzamzuri.github.io/riftline/) · [Code](https://github.com/zaimzamzuri/riftline)
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/mark.svg" width="44" height="44" alt="OLED Saver"></a>
+
+<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
+
+**Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/oled-saver?label=latest&color=1f6feb)](https://github.com/zaimzamzuri/oled-saver/releases/latest)
+
+[Download](https://github.com/zaimzamzuri/oled-saver/releases/latest/download/OledSaver.exe) · [Website](https://zaimzamzuri.github.io/oled-saver/) · [Code](https://github.com/zaimzamzuri/oled-saver)
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/mark.svg" width="44" height="44" alt="DNS Picker"></a>
+
+<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
+
+**The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 100 KB.
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/dns-picker?label=latest&color=1658d2)](https://github.com/zaimzamzuri/dns-picker/releases/latest)
+
+[Download](https://github.com/zaimzamzuri/dns-picker/releases/latest/download/DnsPicker.exe) · [Website](https://zaimzamzuri.github.io/dns-picker/) · [Code](https://github.com/zaimzamzuri/dns-picker)
+
+</td>
+</tr>
+</table>
+
+## Start in one line
+
+On your Windows PC:
+
+```powershell
+# OWN DevKit: no admin rights, opens when it's done
+irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.ps1 | iex
+
+# Riftline
+irm https://zaimzamzuri.github.io/riftline/win | iex
+```
+
+On a fresh Debian or Ubuntu server:
+
+```sh
+# Project OWN (Open Web Node): then finish in the browser, step by step
+curl -fsSL https://zaimzamzuri.github.io/project-own/install | sudo bash
+
+# Or only a Riftline relay
+curl -fsSL https://zaimzamzuri.github.io/riftline/relay | sudo bash
+```
+
+## What every project promises
 
 | | |
-|---|---|
-| <img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="40" height="40" alt=""> | **[Project OWN (Open Web Node)](https://zaimzamzuri.github.io/project-own/)**: a free server control panel for Debian and Ubuntu. Websites, apps, email, backups and game servers, installed in one line. · [repo](https://github.com/zaimzamzuri/project-own) |
-| <img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="40" height="40" alt=""> | **[OWN DevKit](https://zaimzamzuri.github.io/own-devkit/)**: your whole dev kit on any Windows PC. PHP, Node.js, Python, Go, databases and your editor, portable, side by side. · [repo](https://github.com/zaimzamzuri/own-devkit) |
-| <img src="https://zaimzamzuri.github.io/riftline/img/riftline.svg" width="40" height="40" alt=""> | **[Riftline](https://zaimzamzuri.github.io/riftline/)**: lower your game ping, free. Every route timed live, your game on the fastest, through a relay you run. · [repo](https://github.com/zaimzamzuri/riftline) |
-| <img src="https://zaimzamzuri.github.io/oled-saver/mark.svg" width="40" height="40" alt=""> | **[OLED Saver](https://zaimzamzuri.github.io/oled-saver/)**: burn-in protection for just your OLED, while your other monitors stay on. · [repo](https://github.com/zaimzamzuri/oled-saver) |
-| <img src="https://zaimzamzuri.github.io/dns-picker/mark.svg" width="40" height="40" alt=""> | **[DNS Picker](https://zaimzamzuri.github.io/dns-picker/)**: the fastest DNS for your Windows PC, measured, not guessed. · [repo](https://github.com/zaimzamzuri/dns-picker) |
+|:---|:---|
+| **Free, all of it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
+| **Yours to keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
+| **No lock-in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
+| **Light** | OLED Saver and DNS Picker are about 100 KB each, LaunchX pages build in under 10 ms, the Project OWN panel and its helper use about 37 MB. |
+| **Private** | No ads, no tracking, no telemetry. |
 
-All free and open source: no accounts, no ads, no tracking. Everything in one place: **[zaimzamzuri.github.io](https://zaimzamzuri.github.io)**
+<sub>Licences: AGPL-3.0 for Project OWN and OWN DevKit, so they stay open, changed versions included. MIT for LaunchX, Riftline, OLED Saver and DNS Picker, so you can build on them freely.</sub>
+
+<div align="center">
+
+<br>
+
+**[zaimzamzuri.github.io](https://zaimzamzuri.github.io)**<br>
+<sub>Found a bug or have an idea? Open an issue on that project's repo.</sub>
+
+</div>
