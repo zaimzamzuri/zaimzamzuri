@@ -6,7 +6,7 @@
 plus small Windows tools that each fix one thing well.<br>
 No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
-<p><kbd>&nbsp;① Build on your PC&nbsp;</kbd> → <kbd>&nbsp;② Launch a finished SaaS&nbsp;</kbd> → <kbd>&nbsp;③ Own the server it runs on&nbsp;</kbd></p>
+<p><kbd>&nbsp;1&nbsp;·&nbsp;Build on your PC&nbsp;</kbd> → <kbd>&nbsp;2&nbsp;·&nbsp;Launch a finished SaaS&nbsp;</kbd> → <kbd>&nbsp;3&nbsp;·&nbsp;Own the server it runs on&nbsp;</kbd></p>
 
 <p><a href="https://zaimzamzuri.github.io"><b>zaimzamzuri.github.io</b></a> · every project in one place</p>
 
@@ -22,7 +22,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 <a href="https://zaimzamzuri.github.io/own-devkit/"><img src="https://zaimzamzuri.github.io/own-devkit/devkit-mark.svg" width="52" height="52" alt="OWN DevKit"></a>
 
-<sub><b>① BUILD</b></sub><br>
+<sub><b>STEP 1 · BUILD</b></sub><br>
 <b><a href="https://zaimzamzuri.github.io/own-devkit/">OWN DevKit</a></b>
 
 **Your whole dev kit on any Windows PC.**
@@ -32,7 +32,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 - Portable on a USB stick, editor included. No admin rights
 - Backups on your schedule, and one click to publish to your server
 
-[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/own-devkit?label=latest&color=e4572e)](https://github.com/zaimzamzuri/own-devkit/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/own-devkit?label=latest&color=b8391f)](https://github.com/zaimzamzuri/own-devkit/releases/latest)
 
 [Website](https://zaimzamzuri.github.io/own-devkit/) · [Download](https://github.com/zaimzamzuri/own-devkit/releases/latest) · [Code](https://github.com/zaimzamzuri/own-devkit)
 
@@ -41,7 +41,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 <a href="https://zaimzamzuri.github.io/launch-x/"><img src="https://zaimzamzuri.github.io/launch-x/img/logo.png" width="52" height="52" alt="LaunchX"></a>
 
-<sub><b>② LAUNCH</b></sub><br>
+<sub><b>STEP 2 · LAUNCH</b></sub><br>
 <b><a href="https://zaimzamzuri.github.io/launch-x/">LaunchX</a></b>
 
 **A finished SaaS, so your time goes into your product.**
@@ -51,7 +51,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 - Tested end to end before every release
 - MIT licence: build on it, sell it, keep your code
 
-[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/launch-x?label=latest&color=f97316)](https://github.com/zaimzamzuri/launch-x/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/launch-x?label=latest&color=c2410c)](https://github.com/zaimzamzuri/launch-x/releases/latest)
 
 [Website](https://zaimzamzuri.github.io/launch-x/) · [Quick start](https://github.com/zaimzamzuri/launch-x#quick-start) · [Code](https://github.com/zaimzamzuri/launch-x)
 
@@ -60,7 +60,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 <a href="https://zaimzamzuri.github.io/project-own/"><img src="https://zaimzamzuri.github.io/project-own/own-mark.svg" width="52" height="52" alt="Project OWN (Open Web Node)"></a>
 
-<sub><b>③ OWN</b></sub><br>
+<sub><b>STEP 3 · OWN</b></sub><br>
 <b><a href="https://zaimzamzuri.github.io/project-own/">Project OWN</a></b> (Open Web Node)
 
 **Your own server, set up in one line.**
@@ -70,7 +70,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 - Never phones home. Remove the panel and your sites keep running
 - Early beta: try it on a spare machine first
 
-[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/project-own?label=latest&color=e4572e)](https://github.com/zaimzamzuri/project-own/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/project-own?label=latest&color=b8391f)](https://github.com/zaimzamzuri/project-own/releases/latest)
 
 [Website](https://zaimzamzuri.github.io/project-own/) · [Install](https://github.com/zaimzamzuri/project-own#install) · [Code](https://github.com/zaimzamzuri/project-own)
 
@@ -81,7 +81,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 ## How they fit together
 
 ```mermaid
-flowchart LR
+flowchart TB
     lx["LaunchX<br/>plain PHP, MIT"]
     subgraph pc["Your PC"]
         dev["OWN DevKit"]
@@ -116,7 +116,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 **Lower your ping. Free.** Finds a faster route to your game's server and puts only your game on it, through a relay you run. The relay is one line on Linux, or one click on Project OWN.
 
-[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/riftline?label=latest&color=2fd8ea)](https://github.com/zaimzamzuri/riftline/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/riftline?label=latest&color=0e7490)](https://github.com/zaimzamzuri/riftline/releases/latest)
 
 [Download](https://github.com/zaimzamzuri/riftline/releases/latest/download/Riftline.exe) · [Website](https://zaimzamzuri.github.io/riftline/) · [Code](https://github.com/zaimzamzuri/riftline)
 
@@ -129,7 +129,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 **Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
 
-[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/oled-saver?label=latest&color=1f6feb)](https://github.com/zaimzamzuri/oled-saver/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/oled-saver?label=latest&color=0969da)](https://github.com/zaimzamzuri/oled-saver/releases/latest)
 
 [Download](https://github.com/zaimzamzuri/oled-saver/releases/latest/download/OledSaver.exe) · [Website](https://zaimzamzuri.github.io/oled-saver/) · [Code](https://github.com/zaimzamzuri/oled-saver)
 
@@ -176,9 +176,9 @@ curl -fsSL https://zaimzamzuri.github.io/riftline/relay | sudo bash
 
 | | |
 |:---|:---|
-| **Free, all of it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
-| **Yours to keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
-| **No lock-in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
+| **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
+| **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
+| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
 | **Light** | OLED Saver and DNS Picker are about 100 KB each, LaunchX pages build in under 10 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. |
 
