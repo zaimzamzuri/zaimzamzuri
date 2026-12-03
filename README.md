@@ -131,7 +131,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
 <sub><b>PLATE V.</b> Only the OLED goes dark.</sub>
 
-<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
+<a href="https://zaimzamzuri.github.io/oled-saver/"><img src="https://zaimzamzuri.github.io/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/oled-saver/">OLED Saver</a></b>
 
 **Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
 
@@ -145,7 +145,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
 <sub><b>PLATE VI.</b> Measured on your own PC.</sub>
 
-<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
+<a href="https://zaimzamzuri.github.io/dns-picker/"><img src="https://zaimzamzuri.github.io/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.github.io/dns-picker/">DNS Picker</a></b>
 
 **The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 100 KB.
 
