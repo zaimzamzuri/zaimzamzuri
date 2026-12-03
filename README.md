@@ -47,7 +47,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 **A finished SaaS, so your time goes into your product.**
 
 - Sign-in, SSO, plans, payments, invoices, a store, an admin panel and an API, already built
-- Plain PHP: no framework, zero dependencies, pages in under 10 ms
+- Plain PHP: no framework, zero dependencies, the home page built in about 7 ms
 - Tested end to end before every release
 - MIT licence: build on it, sell it, keep your code
 
@@ -177,7 +177,7 @@ curl -fsSL https://zaimzamzuri.github.io/riftline/relay | sudo bash
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
 | **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
 | **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
-| **Light** | OLED Saver and DNS Picker are about 100 KB each, LaunchX pages build in under 10 ms, the Project OWN panel and its helper use about 37 MB. |
+| **Light** | OLED Saver and DNS Picker are about 100 KB each, a LaunchX home page builds in about 7 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. |
 
 <sub>Licences: AGPL-3.0 for Project OWN and OWN DevKit, so they stay open, changed versions included. MIT for LaunchX, Riftline, OLED Saver and DNS Picker, so you can build on them freely.</sub>
