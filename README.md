@@ -133,7 +133,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/oled-saver/">OLED Saver</a></b>
 
-**Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 100 KB.
+**Burn-in protection for just your OLED.** Blanks the screens you pick when you're away, or runs a swapping pixel pattern, while the rest of your desk stays on. About 140 KB.
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/oled-saver?label=latest&color=0969da)](https://github.com/zaimzamzuri/oled-saver/releases/latest)
 
@@ -147,7 +147,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/dns-picker/">DNS Picker</a></b>
 
-**The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 100 KB.
+**The fastest DNS for your PC, measured, not guessed.** Times worldwide and regional DNS services from your own PC, switches in one click, and switches back in one more. About 140 KB.
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/dns-picker?label=latest&color=1658d2)](https://github.com/zaimzamzuri/dns-picker/releases/latest)
 
@@ -186,7 +186,7 @@ curl -fsSL https://zaimzamzuri.my/riftline/relay | sudo bash
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
 | **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
 | **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
-| **Light** | OLED Saver and DNS Picker are about 100 KB each, a LaunchX home page builds in about 7 ms, the Project OWN panel and its helper use about 37 MB. |
+| **Light** | OLED Saver and DNS Picker are about 140 KB each, a LaunchX home page builds in about 7 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. |
 
 <sub>Licences: AGPL-3.0 for Project OWN and OWN DevKit, so they stay open, changed versions included. MIT for LaunchX, Riftline, OLED Saver and DNS Picker, so you can build on them freely.</sub>
