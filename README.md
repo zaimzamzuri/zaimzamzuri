@@ -91,7 +91,7 @@ flowchart LR
     lx -->|"start from it"| app
     app -->|"publish in one click"| own
     own -->|"hosts it, with HTTPS"| site
-    own -.->|"backups come home"| dev
+    dev -.->|"fetches its backups, encrypted"| own
     classDef ownk stroke:#e4572e,stroke-width:2px
     classDef lxk stroke:#f97316,stroke-width:2px
     class dev,own ownk
