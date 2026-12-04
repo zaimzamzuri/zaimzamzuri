@@ -189,7 +189,7 @@ curl -fsSL https://zaimzamzuri.my/riftline/relay | sudo bash
 | **Light** | OLED Saver and DNS Picker are about 140 KB each, a LaunchX home page builds in about 7 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. |
 
-<sub>Licences: AGPL-3.0 for Project OWN and OWN DevKit, so they stay open, changed versions included. MIT for LaunchX, Riftline, OLED Saver and DNS Picker, so you can build on them freely.</sub>
+<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
 
 <div align="center">
 
