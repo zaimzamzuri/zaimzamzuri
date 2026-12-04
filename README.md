@@ -1,12 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/masthead-dark.svg">
-  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP. No accounts, no ads, no tracking. Six tools, every feature free. Build it. Launch it. Own it.">
+  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP. No accounts, no ads, no tracking. Seven tools, every feature free. Build it. Launch it. Own it.">
 </picture>
 
 <div align="center">
 
 <p><b>Free, open-source software that takes your idea from your PC to your own server,</b><br>
-plus small Windows tools that each fix one thing well.<br>
+sales funnels and checkout for people who sell online,<br>
+and small Windows tools that each fix one thing well.<br>
 No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
 <p><kbd>&nbsp;1&nbsp;·&nbsp;Build on your PC&nbsp;</kbd> → <kbd>&nbsp;2&nbsp;·&nbsp;Launch a finished SaaS&nbsp;</kbd> → <kbd>&nbsp;3&nbsp;·&nbsp;Own the server it runs on&nbsp;</kbd></p>
@@ -108,6 +109,37 @@ flowchart LR
 
 Each piece works on its own, and each is better with the others: OWN DevKit gives a LaunchX app the PHP and database it needs on your PC, publishes it to your Project OWN server, and keeps an encrypted copy of that server's backups at home.
 
+## For sellers and marketers
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zaimzamzuri.my/venturi/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://zaimzamzuri.my/venturi/img/studio-dark.webp"><img src="https://zaimzamzuri.my/venturi/img/studio-light.webp" width="100%" alt="Venturi Studio's Today page: sales, orders, visitors and conversion, sales for the last 14 days, each flow drawn as a stream of visitors that narrows to sales, and the latest orders."></picture></a><br>
+<sub><b>PLATE IV.</b> Wide where visitors arrive, narrow where they pay.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>THEN · SELL IT</b></sub><br>
+<b><a href="https://zaimzamzuri.my/venturi/">Venturi</a></b>
+
+**Sales funnels and checkout you own. Narrow the path, speed up the sale.**
+
+- Your ad money lands on a page that's already built: a published sales page answered in 0.57 ms (median of 500 requests on a test server)
+- Every lead and sale sent to Meta, TikTok and Google from your server too, so ad blockers and iPhones don't hide them
+- More from every buyer: order bumps, one-click upsells, downsells and discount codes
+- 11 online payment services, cash on delivery and bank transfer, or add one as a zip
+- Free and open source: nothing to pay per funnel, per contact or per store
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/venturi?label=latest&color=c23a1c)](https://github.com/zaimzamzuri/venturi/releases/latest)
+
+[Website](https://zaimzamzuri.my/venturi/) · [Install](https://github.com/zaimzamzuri/venturi#install) · [Code](https://github.com/zaimzamzuri/venturi)
+
+</td>
+</tr>
+</table>
+
 ## Small tools for your Windows PC
 
 <table>
@@ -115,7 +147,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
-<sub><b>PLATE IV.</b> Skip the scenic route.</sub>
+<sub><b>PLATE V.</b> Skip the scenic route.</sub>
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/riftline/">Riftline</a></b>
 
@@ -129,7 +161,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
-<sub><b>PLATE V.</b> Only the OLED goes dark.</sub>
+<sub><b>PLATE VI.</b> Only the OLED goes dark.</sub>
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/oled-saver/">OLED Saver</a></b>
 
@@ -143,7 +175,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
-<sub><b>PLATE VI.</b> Measured on your own PC.</sub>
+<sub><b>PLATE VII.</b> Measured on your own PC.</sub>
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/dns-picker/">DNS Picker</a></b>
 
@@ -179,17 +211,24 @@ curl -fsSL https://zaimzamzuri.my/project-own/install | sudo bash
 curl -fsSL https://zaimzamzuri.my/riftline/relay | sudo bash
 ```
 
+On any host with PHP 8.3 and MySQL 8 or MariaDB 10.6:
+
+```sh
+# Venturi: point the site at its public/ folder, then open it in a browser to install
+git clone https://github.com/zaimzamzuri/venturi.git
+```
+
 ## What every project promises
 
 | | |
 |:---|:---|
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
 | **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
-| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom. |
-| **Light** | OLED Saver and DNS Picker are about 140 KB each, a LaunchX home page builds in about 7 ms, the Project OWN panel and its helper use about 37 MB. |
+| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database. |
+| **Light** | OLED Saver and DNS Picker are about 140 KB each, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. |
 
-<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
+<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Venturi and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
 
 <div align="center">
 
