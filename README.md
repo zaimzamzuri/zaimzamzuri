@@ -127,7 +127,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 **Sales funnels and checkout you own. Narrow the path, speed up the sale.**
 
 - Your ad money lands on a page that's already built: a published sales page answered in 0.57 ms (median of 500 requests on a test server)
-- Every lead and sale sent to Meta, TikTok and Google from your server too, so ad blockers and iPhones don't hide them
+- Every lead and sale sent to Meta and TikTok from your server too, so ad blockers and iPhones don't hide them (Google gets them from the page)
 - More from every buyer: order bumps, one-click upsells, downsells and discount codes
 - 11 online payment services, cash on delivery and bank transfer, or add one as a zip
 - Free and open source: nothing to pay per funnel, per contact or per store
