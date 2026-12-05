@@ -129,7 +129,8 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 - Your ad money lands on a page that's already built: a published sales page answered in 0.57 ms (median of 500 requests on a test server)
 - Every lead and sale sent to Meta and TikTok from your server too, so ad blockers and iPhones don't hide them (Google gets them from the page)
 - More from every buyer: order bumps, one-click upsells, downsells and discount codes
-- 11 online payment services, cash on delivery and bank transfer, or add one as a zip
+- 14 online payment services (FPX through five of them), cash on delivery and bank transfer, or add one as a zip
+- Affiliates who earn only on sales that stay paid, and daily backups sealed with your passphrase on S3 or SFTP
 - Free and open source: nothing to pay per funnel, per contact or per store
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/venturi?label=latest&color=c23a1c)](https://github.com/zaimzamzuri/venturi/releases/latest)
