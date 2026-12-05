@@ -130,6 +130,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 - Every lead and sale sent to Meta and TikTok from your server too, so ad blockers and iPhones don't hide them (Google gets them from the page)
 - See which ads pay: each campaign's spend next to the sales it brought, with ROAS and cost per order
 - More from every buyer: order bumps, one-click upsells, downsells and discount codes
+- Get paid every month: subscriptions and payment plans that work with FPX too, and members-only pages buyers open with an emailed link
 - 14 online payment services (FPX through five of them), cash on delivery and bank transfer, or add one as a zip
 - Couriers booked from the order (EasyParcel, Delyva), tax, and invoices with LHDN MyInvois e-invoices
 - Affiliates who earn only on sales that stay paid, and daily backups sealed with your passphrase on S3 or SFTP
