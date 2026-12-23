@@ -30,7 +30,7 @@ No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 <sub><b>STEP 1 · BUILD</b></sub><br>
 <a href="https://zaimzamzuri.my/own-devkit/"><img src="https://zaimzamzuri.my/own-devkit/devkit-mark.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/own-devkit/">OWN DevKit</a></b>
 
-**Your whole dev kit on any Windows PC.**
+**Your whole dev kit on any Windows PC or Mac.**
 
 - PHP, Node.js, Python, Go and databases, side by side, from their makers' official builds
 - Drop a project in and it runs at `NAME.localhost`
@@ -204,6 +204,13 @@ irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.p
 
 # Riftline
 irm https://zaimzamzuri.my/riftline/win | iex
+```
+
+On your Mac (Apple silicon, macOS 14 or newer), in Terminal:
+
+```sh
+# OWN DevKit: no password, opens when it's done
+curl -fsSL https://zaimzamzuri.my/own-devkit/mac | sh
 ```
 
 On a fresh Debian or Ubuntu server:
