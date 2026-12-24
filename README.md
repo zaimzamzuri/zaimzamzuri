@@ -1,12 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/masthead-dark.svg">
-  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP. No accounts, no ads, no tracking. Seven tools, every feature free. Build it. Launch it. Own it.">
+  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP, AI. No accounts, no ads, no tracking. Eight tools, every feature free. Build it. Launch it. Own it.">
 </picture>
 
 <div align="center">
 
 <p><b>Free, open-source software that takes your idea from your PC to your own server,</b><br>
 sales funnels and checkout for people who sell online,<br>
+the free parts of eleven AI services in one app,<br>
 and small Windows tools that each fix one thing well.<br>
 No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
@@ -145,6 +146,39 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 </tr>
 </table>
 
+## AI without the bill
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zaimzamzuri.my/savonius/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-savonius-dark.svg"><img src=".github/readme/plate-savonius-light.svg" width="100%" alt="A till prints an example bill from Savonius: three questions, each with its model, its service, its tokens and the price 0.00. The total is 0.00, with a circle around it in blue pen."></picture></a><br>
+<sub><b>PLATE V.</b> The bill that always says 0.00.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>ALL ALONG · ASK</b></sub><br>
+<a href="https://zaimzamzuri.my/savonius/"><img src="https://zaimzamzuri.my/savonius/favicon.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/savonius/">Savonius</a></b>
+
+**Free AI, from every direction. You pay 0.00.**
+
+- The free parts of eleven AI services, OpenRouter, Groq and Google AI Studio among them, in one Windows app that counts what is left of each
+- Picks a model for every question and tells you why. When one service is used up, the next one takes over
+- Never spends a cent: a model runs only when its price is proven to be zero, and "not sure" means no
+- Works in your projects: it reads and changes files, runs tests, tries your pages out in a browser of its own, and asks before it does
+- Big jobs go to a team of agents, important questions to several models that you can compare
+- Your editor and your scripts can use all of it through one address on your PC
+- First version, written from the services' public documents and not tried with real accounts yet: open an issue if something needs a fix
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/savonius?label=latest&color=00765a)](https://github.com/zaimzamzuri/savonius/releases/latest)
+
+[Website](https://zaimzamzuri.my/savonius/) · [Download](https://github.com/zaimzamzuri/savonius/releases/latest/download/Savonius-setup.exe) · [What is free](https://github.com/zaimzamzuri/savonius#what-is-free-today) · [Code](https://github.com/zaimzamzuri/savonius)
+
+</td>
+</tr>
+</table>
+
 ## Small tools for your Windows PC
 
 <table>
@@ -152,7 +186,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
-<sub><b>PLATE V.</b> Skip the scenic route.</sub>
+<sub><b>PLATE VI.</b> Skip the scenic route.</sub>
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/riftline/">Riftline</a></b>
 
@@ -166,7 +200,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
-<sub><b>PLATE VI.</b> Only the OLED goes dark.</sub>
+<sub><b>PLATE VII.</b> Only the OLED goes dark.</sub>
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/oled-saver/">OLED Saver</a></b>
 
@@ -180,7 +214,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
-<sub><b>PLATE VII.</b> Measured on your own PC.</sub>
+<sub><b>PLATE VIII.</b> Measured on your own PC.</sub>
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/dns-picker/">DNS Picker</a></b>
 
@@ -201,6 +235,9 @@ On your Windows PC:
 ```powershell
 # OWN DevKit: no admin rights, opens when it's done
 irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.ps1 | iex
+
+# Savonius: free AI from eleven services, no admin rights, opens when it's done
+irm https://zaimzamzuri.my/savonius/win | iex
 
 # Riftline
 irm https://zaimzamzuri.my/riftline/win | iex
@@ -235,12 +272,12 @@ git clone https://github.com/zaimzamzuri/venturi.git
 | | |
 |:---|:---|
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
-| **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, no account to make. |
-| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database. |
-| **Light** | OLED Saver and DNS Picker are about 140 KB each, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
-| **Private** | No ads, no tracking, no telemetry. |
+| **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, nowhere to sign up. |
+| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database; Savonius saves all your chats as plain text whenever you like. |
+| **Light** | OLED Saver and DNS Picker are about 140 KB each, Savonius is a download of about 18 MB, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
+| **Private** | No ads, no tracking, no telemetry. Savonius sends a question only to the service that answers it, and says beforehand what that service does with it. |
 
-<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Venturi and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
+<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Venturi, Savonius and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
 
 <div align="center">
 
