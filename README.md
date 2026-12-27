@@ -127,11 +127,12 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 **Your app, on free clouds that you own.**
 
-- Puts PHP, Node.js, Python, Go and container apps on your own Google Cloud Run, TiDB Cloud, Neon and Cloudflare accounts
+- Five levels with a guided setup: from a static site to an app in two regions with a load balancer and encrypted offsite backups
+- Works on your own accounts at Google Cloud Run, TiDB Cloud, Neon, Cloudflare and Backblaze
 - Shows what will be made, where, why, and whether it can cost money, before anything exists
 - Your coding agent can plan and deploy. Only you can approve
 - Goes on after a crash, goes back to an earlier version with one click, and stops all changes with one button
-- This is the first version, and the clouds were not tried with real accounts yet: open an issue if something needs a fix
+- The clouds were not tried with real accounts yet: open an issue if something needs a fix
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/skyrig?label=latest&color=b93800)](https://github.com/zaimzamzuri/skyrig/releases/latest)
 
