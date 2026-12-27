@@ -1,0 +1,42 @@
+# The version badges of all projects, drawn here so that no other website is needed.
+name: Badges
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/badges.mjs', '.github/workflows/badges.yml']
+
+permissions:
+  contents: write
+  actions: write # only to stay switched on, see the last step
+
+concurrency: badges
+
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: badges
+          path: out
+      - run: node .github/badges.mjs out
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Keep what changed
+        working-directory: out
+        run: |
+          git add -- '*.svg'
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m 'New versions'
+          git push -q origin HEAD:badges
+      - name: Stay switched on
+        # GitHub switches off a schedule after 60 quiet days.
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/badges.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
