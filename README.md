@@ -7,7 +7,7 @@
 
 <p><b>Free, open-source software that takes your idea from your PC to your own server,</b><br>
 sales funnels and checkout for people who sell online,<br>
-the free parts of eleven AI services in one app,<br>
+free AI from eleven services and your own PCs, in one app,<br>
 and small Windows tools that each fix one thing well.<br>
 No paid tiers, no accounts, no lock-in: every piece is yours to keep.</p>
 
@@ -163,13 +163,15 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 
 **Free AI, from every direction. You pay 0.00.**
 
-- The free parts of eleven AI services, OpenRouter, Groq and Google AI Studio among them, in one Windows app that counts what is left of each
-- Picks a model for every question and tells you why. When one service is used up, the next one takes over
+- The free parts of eleven AI services and the open models on your own PCs, together in one app for Windows and Mac
+- Picks a model for every question and tells you why. When one service is used up, the next one takes over, and after them your own PC
 - Never spends a cent: a model runs only when its price is proven to be zero, and "not sure" means no
-- Works in your projects: it reads and changes files, runs tests, tries your pages out in a browser of its own, and asks before it does
+- Works in your projects: it reads and changes files, runs tests, shows the page it builds beside the chat, and asks before it does
+- Talks and listens, remembers what matters, makes pictures, music and short clips on your graphics card, and cuts your videos when you ask
+- Comes along: write to it through Telegram or Discord, or open the whole app on your phone
 - Big jobs go to a team of agents, important questions to several models that you can compare
-- Your editor and your scripts can use all of it through one address on your PC
-- First version, written from the services' public documents and not tried with real accounts yet: open an issue if something needs a fix
+- Your editor, your scripts and other AIs such as Claude Code can hand it their work
+- The connections to the services follow their public documents and were not tried with real accounts yet: open an issue if something needs a fix
 
 [![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/savonius?label=latest&color=00765a)](https://github.com/zaimzamzuri/savonius/releases/latest)
 
@@ -236,7 +238,7 @@ On your Windows PC:
 # OWN DevKit: no admin rights, opens when it's done
 irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.ps1 | iex
 
-# Savonius: free AI from eleven services, no admin rights, opens when it's done
+# Savonius: free AI from eleven services and your own PC, no admin rights, opens when it's done
 irm https://zaimzamzuri.my/savonius/win | iex
 
 # Riftline
@@ -248,6 +250,9 @@ On your Mac (Apple silicon, macOS 14 or newer), in Terminal:
 ```sh
 # OWN DevKit: no password, opens when it's done
 curl -fsSL https://zaimzamzuri.my/own-devkit/mac | sh
+
+# Savonius: free AI, for macOS 15 or newer, no password either
+curl -fsSL https://zaimzamzuri.my/savonius/mac | sh
 ```
 
 On a fresh Debian or Ubuntu server:
@@ -274,8 +279,8 @@ git clone https://github.com/zaimzamzuri/venturi.git
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
 | **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, nowhere to sign up. |
 | **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database; Savonius saves all your chats as plain text whenever you like. |
-| **Light** | OLED Saver and DNS Picker are about 140 KB each, Savonius is a download of about 18 MB, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
-| **Private** | No ads, no tracking, no telemetry. Savonius sends a question only to the service that answers it, and says beforehand what that service does with it. |
+| **Light** | OLED Saver and DNS Picker are about 140 KB each, Savonius is a download of about 28 MB, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
+| **Private** | No ads, no tracking, no telemetry. Savonius sends a question only to the service that answers it, says beforehand what that service does with it, and keeps it at home when a model on your own PC answers. |
 
 <sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Venturi, Savonius and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
 
