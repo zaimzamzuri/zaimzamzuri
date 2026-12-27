@@ -125,12 +125,14 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <sub><b>OR STEP 3 · NO SERVER</b></sub><br>
 <a href="https://zaimzamzuri.my/skyrig/"><img src="https://zaimzamzuri.my/skyrig/favicon.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/skyrig/">Skyrig</a></b>
 
-**Your app, on free clouds that you own.**
+**Free cloud hosting for websites, shops and apps, on accounts that belong to you.**
 
 - Five levels with a guided setup: from a static site to an app in two regions with a load balancer and encrypted offsite backups
-- Works on your own accounts at Google Cloud Run, TiDB Cloud, Neon, Cloudflare and Backblaze
+- Laravel, Next.js, Django, Rails, Spring Boot, ASP.NET Core and more, with MySQL, PostgreSQL or SQLite. [Nine real apps to start from](https://github.com/zaimzamzuri/skyrig#nine-real-apps-to-start-from)
+- Works on your own accounts at Google Cloud Run, TiDB Cloud, Neon, Turso, Cloudflare and Backblaze. A website cannot cost anything; Google can bill above its free amount
+- JavaScript or TypeScript? Then one Cloudflare account is enough, database included, with no payment method unless the app keeps files
 - Shows what will be made, where, why, and whether it can cost money, before anything exists
-- Your coding agent can plan and deploy. Only you can approve
+- Your AI agent can run it with 23 tools over MCP. Only you can approve
 - Goes on after a crash, goes back to an earlier version with one click, and stops all changes with one button
 - The clouds were not tried with real accounts yet: open an issue if something needs a fix
 
@@ -273,7 +275,7 @@ irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.p
 # Savonius: free AI from eleven services and your own PC, no admin rights, opens when it's done
 irm https://zaimzamzuri.my/savonius/win | iex
 
-# Skyrig: your apps on free clouds that you own, no admin rights
+# Skyrig: free cloud hosting on your own accounts, no admin rights
 irm https://zaimzamzuri.my/skyrig/win | iex
 
 # Riftline
@@ -289,7 +291,7 @@ curl -fsSL https://zaimzamzuri.my/own-devkit/mac | sh
 # Savonius: free AI, for macOS 15 or newer, no password either
 curl -fsSL https://zaimzamzuri.my/savonius/mac | sh
 
-# Skyrig: your apps on free clouds that you own (for Linux too)
+# Skyrig: free cloud hosting on your own accounts (for Linux too)
 curl -fsSL https://zaimzamzuri.my/skyrig/get | sh
 ```
 
