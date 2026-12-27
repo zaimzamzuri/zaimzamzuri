@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/masthead-dark.svg">
-  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP, AI. No accounts, no ads, no tracking. Eight tools, every feature free. Build it. Launch it. Own it.">
+  <img src=".github/readme/masthead-light.svg" width="830" alt="zaimzamzuri. Free and open source: Windows, Linux servers, PHP, AI. No accounts, no ads, no tracking. Nine tools, every feature free. Build it. Launch it. Own it.">
 </picture>
 
 <div align="center">
@@ -110,6 +110,37 @@ flowchart LR
 
 Each piece works on its own, and each is better with the others: OWN DevKit gives a LaunchX app the PHP and database it needs on your PC, publishes it to your Project OWN server, and keeps an encrypted copy of that server's backups at home.
 
+## Online without a server
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zaimzamzuri.my/skyrig/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-skyrig-dark.svg"><img src=".github/readme/plate-skyrig-light.svg" width="100%" alt="Skyrig. The app my-shop hangs from three clouds: TiDB Cloud for the database, Cloudflare R2 for files and Cloud Run as the server. It is online while the computer is switched off."></picture></a><br>
+<sub><b>PLATE IV.</b> The computer is off. The app is online.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>OR STEP 3 · NO SERVER</b></sub><br>
+<a href="https://zaimzamzuri.my/skyrig/"><img src="https://zaimzamzuri.my/skyrig/favicon.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/skyrig/">Skyrig</a></b>
+
+**Your app, on free clouds that you own.**
+
+- Puts PHP, Node.js, Python, Go and container apps on your own Google Cloud Run, TiDB Cloud, Neon and Cloudflare accounts
+- Shows what will be made, where, why, and whether it can cost money, before anything exists
+- Your coding agent can plan and deploy. Only you can approve
+- Goes on after a crash, goes back to an earlier version with one click, and stops all changes with one button
+- This is the first version, and the clouds were not tried with real accounts yet: open an issue if something needs a fix
+
+[![Latest release](https://img.shields.io/github/v/release/zaimzamzuri/skyrig?label=latest&color=b93800)](https://github.com/zaimzamzuri/skyrig/releases/latest)
+
+[Website](https://zaimzamzuri.my/skyrig/) · [Guide](https://github.com/zaimzamzuri/skyrig/blob/main/docs/GUIDE.md) · [What is free](https://github.com/zaimzamzuri/skyrig#what-is-free-and-what-is-not) · [Code](https://github.com/zaimzamzuri/skyrig)
+
+</td>
+</tr>
+</table>
+
 ## For sellers and marketers
 
 <table>
@@ -117,7 +148,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="50%" valign="top">
 
 <a href="https://zaimzamzuri.my/venturi/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://zaimzamzuri.my/venturi/img/studio-dark.webp"><img src="https://zaimzamzuri.my/venturi/img/studio-light.webp" width="100%" alt="Venturi Studio's Today page: sales, orders, visitors and conversion, sales for the last 14 days, each flow drawn as a stream of visitors that narrows to sales, and the latest orders."></picture></a><br>
-<sub><b>PLATE IV.</b> Wide where visitors arrive, narrow where they pay.</sub>
+<sub><b>PLATE V.</b> Wide where visitors arrive, narrow where they pay.</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -153,7 +184,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="50%" valign="top">
 
 <a href="https://zaimzamzuri.my/savonius/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/plate-savonius-dark.svg"><img src=".github/readme/plate-savonius-light.svg" width="100%" alt="A till prints an example bill from Savonius: three questions, each with its model, its service, its tokens and the price 0.00. The total is 0.00, with a circle around it in blue pen."></picture></a><br>
-<sub><b>PLATE V.</b> The bill that always says 0.00.</sub>
+<sub><b>PLATE VI.</b> The bill that always says 0.00.</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -188,7 +219,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/social.png" width="100%" alt="Riftline: Lower your ping. Skip the scenic route. An example: 92 ms through your provider's detour via Hong Kong, 14 ms through your relay in Singapore."></a><br>
-<sub><b>PLATE VI.</b> Skip the scenic route.</sub>
+<sub><b>PLATE VII.</b> Skip the scenic route.</sub>
 
 <a href="https://zaimzamzuri.my/riftline/"><img src="https://zaimzamzuri.my/riftline/img/riftline.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/riftline/">Riftline</a></b>
 
@@ -202,7 +233,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/social.png" width="100%" alt="OLED Saver: burn-in protection for just your OLED. The OLED in the middle of the desk is blanked while the two screens beside it are left alone."></a><br>
-<sub><b>PLATE VII.</b> Only the OLED goes dark.</sub>
+<sub><b>PLATE VIII.</b> Only the OLED goes dark.</sub>
 
 <a href="https://zaimzamzuri.my/oled-saver/"><img src="https://zaimzamzuri.my/oled-saver/oled-saver.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/oled-saver/">OLED Saver</a></b>
 
@@ -216,7 +247,7 @@ Each piece works on its own, and each is better with the others: OWN DevKit give
 <td width="33%" valign="top">
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/social.png" width="100%" alt="DNS Picker: the fastest DNS for your PC, measured, not guessed. A results board ranking DNS services by time from one PC in Asia."></a><br>
-<sub><b>PLATE VIII.</b> Measured on your own PC.</sub>
+<sub><b>PLATE IX.</b> Measured on your own PC.</sub>
 
 <a href="https://zaimzamzuri.my/dns-picker/"><img src="https://zaimzamzuri.my/dns-picker/dns-picker.svg" width="22" height="22" alt=""></a>&nbsp;<b><a href="https://zaimzamzuri.my/dns-picker/">DNS Picker</a></b>
 
@@ -241,6 +272,9 @@ irm https://github.com/zaimzamzuri/own-devkit/releases/latest/download/install.p
 # Savonius: free AI from eleven services and your own PC, no admin rights, opens when it's done
 irm https://zaimzamzuri.my/savonius/win | iex
 
+# Skyrig: your apps on free clouds that you own, no admin rights
+irm https://zaimzamzuri.my/skyrig/win | iex
+
 # Riftline
 irm https://zaimzamzuri.my/riftline/win | iex
 ```
@@ -253,6 +287,9 @@ curl -fsSL https://zaimzamzuri.my/own-devkit/mac | sh
 
 # Savonius: free AI, for macOS 15 or newer, no password either
 curl -fsSL https://zaimzamzuri.my/savonius/mac | sh
+
+# Skyrig: your apps on free clouds that you own (for Linux too)
+curl -fsSL https://zaimzamzuri.my/skyrig/get | sh
 ```
 
 On a fresh Debian or Ubuntu server:
@@ -278,11 +315,11 @@ git clone https://github.com/zaimzamzuri/venturi.git
 |:---|:---|
 | **Free,&nbsp;all&nbsp;of&nbsp;it** | No paid tier, no licence key, no feature held back for a "pro" plan. |
 | **Yours&nbsp;to&nbsp;keep** | Open source, running on your PC or your server. Nothing to rent, nowhere to sign up. |
-| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database; Savonius saves all your chats as plain text whenever you like. |
+| **No&nbsp;lock&#8209;in** | Plain code and standard config files. Remove Project OWN and your sites keep running; LaunchX is PHP you can read top to bottom; Venturi keeps every page, order and contact in your own database; Savonius saves all your chats as plain text whenever you like; remove Skyrig and your apps stay online, in your own accounts. |
 | **Light** | OLED Saver and DNS Picker are about 140 KB each, Savonius is a download of about 28 MB, a LaunchX home page builds in about 7 ms, a Venturi sales page answers in about 0.57 ms, the Project OWN panel and its helper use about 37 MB. |
 | **Private** | No ads, no tracking, no telemetry. Savonius sends a question only to the service that answers it, says beforehand what that service does with it, and keeps it at home when a model on your own PC answers. |
 
-<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Venturi, Savonius and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
+<sub>Licences: AGPL-3.0 for Project OWN, OWN DevKit, Skyrig, Venturi, Savonius and Riftline, so they stay open, changed versions included. MIT for LaunchX, OLED Saver and DNS Picker, so you can build on them freely.</sub>
 
 <div align="center">
 
