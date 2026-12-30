@@ -5,7 +5,7 @@ import { join } from 'node:path';
 
 const PROJECTS = {
   'project-own': '#b8391f', 'own-devkit': '#b8391f', 'launch-x': '#c2410c', skyrig: '#b93800', venturi: '#c23a1c',
-  savonius: '#00765a', riftline: '#0e7490', 'oled-saver': '#0969da', 'dns-picker': '#1658d2',
+  savonius: '#00765a', kaeru: '#127536', riftline: '#0e7490', 'oled-saver': '#0969da', 'dns-picker': '#1658d2',
 };
 // Widths of Verdana at 11 pixels, so that the text always fits, whatever font the reader has.
 const WIDE = { '.': 4, '-': 5, v: 6.5, l: 3, a: 6.6, t: 4.3, e: 6.6, s: 5.7 };
